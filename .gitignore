@@ -1,0 +1,18 @@
+# Python bytecode and virtual environments / Python 缓存与虚拟环境
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local environment files / 本地环境配置
+.env
+.env.*
+!.env.example
+
+# Local downloads and reports / 本地产物
+/downloads/
+/outputs/
+
+# OS metadata / 操作系统临时文件
+.DS_Store
+Thumbs.db
